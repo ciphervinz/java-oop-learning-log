@@ -157,3 +157,5 @@ if (value < 5000) {
     // Top Bracket: Base tax + excess over 55,000 * rate
     tax = 4700 + (value - 55000) * 0.12;
 }
+
+Continue where i started
