@@ -127,15 +127,4 @@ A running glossary — add to this the moment something confuses you twice.
 
 ---
 
-## How I'm Using This Repo
-
-1. Study a MOOC part
-2. Summarize it in my own words in `notes/`
-3. Solve the exercises in `exercises/tmcdaata/`
-4. Once a concept feels shaky, build a tiny project for it in `mini-projects/`
-5. Update the Progress Tracker + Reflection Log
-6. Commit with a clear message, e.g. `git commit -m "Complete Part 7: Inheritance notes + exercises"`
-
----
-
 *This log is a living document — updated as I go, not written once and forgotten.*
